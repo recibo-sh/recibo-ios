@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'Recibo'
-  s.version          = '0.1.0'
+  s.version          = '0.1.2'
   s.summary          = 'Recibo Swift 6 StoreKit 2, offline Ed25519 entitlements, and SwiftUI Server-Driven Paywalls SDK.'
   s.description      = <<-DESC
     Native iOS/macOS subscription, entitlement, Customer Center, and Server-Driven Paywalls SDK
@@ -10,8 +10,8 @@ Pod::Spec.new do |s|
   s.license          = { :type => 'Commercial', :text => 'Copyright (c) 2026 Recibo. All rights reserved. Subject to https://recibo.sh/terms.' }
   s.author           = { 'Recibo' => 'hello@recibo.sh' }
   s.source           = {
-    :http => 'https://github.com/recibo-sh/recibo-ios/releases/download/0.1.0/Recibo.xcframework.zip',
-    :sha256 => 'cc0fa89abe158bd2b865d9abb7d66dfeaa203af7f45aba126fa08734c8820606'
+    :http => 'https://github.com/recibo-sh/recibo-ios/releases/download/0.1.2/Recibo.xcframework.zip',
+    :sha256 => '6ec76321cddbc56e69448447ec69621fe1f110b70f45d413f684f922a3227fae'
   }
 
   s.ios.deployment_target = '15.0'

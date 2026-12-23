@@ -21,14 +21,14 @@ Or add to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/recibo-sh/recibo-ios", from: "0.1.0")
+    .package(url: "https://github.com/recibo-sh/recibo-ios", from: "0.1.2")
 ]
 ```
 
 ### CocoaPods
 
 ```ruby
-pod 'Recibo', '~> 0.1.0'
+pod 'Recibo', '~> 0.1.2'
 ```
 
 ## Quick Start
